@@ -1,0 +1,5 @@
+{
+  "name": "Night City Canvas Game",
+  "description": "A modern game canvas featuring a dark night sky and a city silhouette, built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
